@@ -55,6 +55,7 @@ Eine gründliche Neuheitsprüfung steht aus. Ich habe keine Arbeit gefunden, die
 
 | Datei | Inhalt |
 |---|---|
+| src/kern.c | Der Kern auf einer Seite mit Kommentaren und Selbsttest, hier anfangen |
 | src/c.c | Zeilen- gegen Spaltenlayout, rohe Zugriffszeiten |
 | src/d.c | PAX-Blockgrößen |
 | src/e.c | Eine Spalte: Schreiben, Bereich, Summe |
